@@ -12,7 +12,7 @@ ready(function () {
       const pageTitle = document.getElementById('page-title');
       const attr = (el.dataset && el.dataset.slowPostDelay) || el.getAttribute('data-slow-post-delay');
       let delay = parseInt(attr, 10);
-      if (!Number.isFinite(delay) || delay < 0) delay = 30000;
+      if (!isFinite(delay) || delay < 0) delay = 30000;
 
       setTimeout(function () {
         el.classList.remove('hidden');
