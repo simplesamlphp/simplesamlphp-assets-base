@@ -131,7 +131,10 @@ jobs:
 
       - name: unzip artifact for deployment
         run: |
-          unzip -f build.zip
+          # clear the generated dirs so deletions are also applied
+          find css/ webfonts/ icons/ js/ -type f -not -name '.gitkeep' -delete 2>/dev/null || true
+          # Overwrite without prompting
+          unzip -o build.zip
           rm build.zip
 
       - uses: paulhatch/semantic-version@v6.0.2
