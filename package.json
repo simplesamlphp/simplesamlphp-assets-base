@@ -33,7 +33,7 @@
     "sass-embedded": "^1.109.0",
     "sass-loader": "^17.2.0",
     "style-loader": "^4.0.0",
-    "webpack": "^5.114.1",
+    "webpack": "^5.114.4",
     "webpack-cli": "^7.3.3"
   },
   "browserslist": "last 2 versions, ie 11, > 1%"
